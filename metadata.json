@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Drop-off Detective",
+  "description": "Shopflo-style checkout analytics and AI RCA copilot for identifying and fixing e-commerce checkout bottlenecks.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
